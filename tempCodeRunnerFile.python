@@ -1,0 +1,14 @@
+# Importing required functionalities
+import nltk
+from nltk.stem import PorterStemmer
+from nltk.tokenize import word_tokenize
+# Taking input (text) from the user
+text = input("Enter text: ")
+# Tokenization
+tokens = nltk.word_tokenize(text)
+# Create stemmer object
+ps = PorterStemmer()
+# Stemming
+print("Original Words -> Stemmed Words")
+for word in tokens:
+ print(word, "->", ps.stem(word))
